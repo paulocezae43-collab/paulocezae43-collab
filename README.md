@@ -1,64 +1,15 @@
-<a href="https://www.alvadev.com.br"><img src="assets/banner.png" alt="Paulo Salazar, da Alva.dev. Sites sob medida para o seu negócio ser escolhido." width="100%"></a>
+<a href="https://www.alvadev.com.br"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg"><img src="assets/hero.svg" alt="Do rascunho ao site no ar. Animação de rascunhos virando os sites de clientes da Alva.dev." width="100%"></picture></a>
 
-Sou desenvolvedor web em Catanduva, SP, e dono da **[Alva.dev](https://www.alvadev.com.br)**. Crio sites, cardápios digitais e catálogos para negócios que querem ser encontrados e receber mais contatos. Cuido de tudo: conversa inicial, design, código e domínio no ar.
+<a href="https://wa.me/5517996618272?text=Ol%C3%A1%2C%20Paulo!%20Vim%20pelo%20seu%20GitHub%20e%20quero%20um%20or%C3%A7amento."><img src="assets/btn-whatsapp.svg" alt="Pedir orçamento no WhatsApp" width="50%"></a><a href="https://www.alvadev.com.br"><img src="assets/btn-site.svg" alt="Ver alvadev.com.br" width="50%"></a>
 
-<p>
-  <a href="https://wa.me/5517996618272?text=Ol%C3%A1%2C%20Paulo!%20Vim%20pelo%20seu%20GitHub%20e%20quero%20um%20or%C3%A7amento."><img src="assets/whatsapp.png" alt="Pedir orçamento no WhatsApp" height="44"></a>
-  &nbsp;
-  <a href="https://www.alvadev.com.br"><img src="assets/site.png" alt="Ver o site da Alva.dev" height="44"></a>
-</p>
+Sou Paulo Salazar, desenvolvedor web em Catanduva, SP, e dono da **[Alva.dev](https://www.alvadev.com.br)**. Crio sites, cardápios digitais, catálogos e sistemas de agendamento sob medida. Você fala direto comigo, da primeira conversa ao domínio no ar.
 
-## Sites no ar
+<a href="https://www.vilabohemia.com.br"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-vilabohemia-static.svg"><img src="assets/card-vilabohemia.svg" alt="Vila Bohêmia, bar e lounge: site com reserva de mesa, cardápio e agenda de shows" width="50%"></picture></a><a href="https://www.swsmad.com.br"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-sws-static.svg"><img src="assets/card-sws.svg" alt="SWS Ferramentas: catálogo de serras, máquinas e EPIs com busca" width="50%"></picture></a><a href="https://studios7.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-studiosete7-static.svg"><img src="assets/card-studiosete7.svg" alt="Studio sete7, barbearia: site com tabela de preços e agendamento pelo WhatsApp" width="50%"></picture></a><a href="https://www.coposujocatanduva.com.br"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-coposujo-static.svg"><img src="assets/card-coposujo.svg" alt="Boteco Copo Sujo: cardápio digital com pedido pelo WhatsApp" width="50%"></picture></a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.vilabohemia.com.br"><img src="assets/vilabohemia.png" alt="Página inicial do site da Vila Bohêmia" width="100%"></a>
-      <h3><a href="https://www.vilabohemia.com.br">Vila Bohêmia</a></h3>
-      <p>Bar e lounge. Reserva de mesa, cardápio, galeria e agenda de shows.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.swsmad.com.br"><img src="assets/sws.png" alt="Página inicial do site da SWS Ferramentas" width="100%"></a>
-      <h3><a href="https://www.swsmad.com.br">SWS Ferramentas</a></h3>
-      <p>Catálogo de serras, máquinas e EPIs, com busca e atendimento separado para São Paulo e Paraná.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://studios7.vercel.app"><img src="assets/studiosete7.png" alt="Página inicial do site da barbearia Studio sete7" width="100%"></a>
-      <h3><a href="https://studios7.vercel.app">Studio sete7</a></h3>
-      <p>Barbearia. O cliente escolhe serviço, dia e hora, e a mensagem chega pronta no WhatsApp.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.coposujocatanduva.com.br"><img src="assets/coposujo.png" alt="Página inicial do cardápio digital do Boteco Copo Sujo" width="100%"></a>
-      <h3><a href="https://www.coposujocatanduva.com.br">Boteco Copo Sujo</a></h3>
-      <p>Cardápio digital com busca. O cliente pede da mesa ou de casa e fecha no WhatsApp.</p>
-    </td>
-  </tr>
-</table>
+Quer ver outros estilos? Veja os [sites de demonstração](https://www.alvadev.com.br/demonstracoes), feitos com marcas fictícias.
 
-Quer ver outros estilos? A [página de demonstrações](https://www.alvadev.com.br/demonstracoes) reúne sites de exemplo, feitos com marcas fictícias.
+<img src="assets/stack.svg" alt="Tecnologias: Next.js, React, TypeScript, Tailwind CSS, GSAP, Three.js, Node.js, PostgreSQL, Supabase e Vercel" width="100%">
 
-## O que eu faço
+<a href="https://wa.me/5517996618272?text=Ol%C3%A1%2C%20Paulo!%20Vim%20pelo%20seu%20GitHub%20e%20quero%20um%20or%C3%A7amento."><img src="assets/contato.svg" alt="Vamos tirar seu site do papel? Chamar no WhatsApp" width="100%"></a>
 
-- **Site institucional e landing page:** apresenta o negócio e leva o visitante até o contato.
-- **Cardápio digital e catálogo:** o cliente encontra o que quer e chama no WhatsApp.
-- **Agendamento e sistema de gestão:** horários, estoque e financeiro no mesmo lugar.
-
-## Como funciona
-
-1. **Conversa:** entendo o negócio, o público e o que o site precisa resolver.
-2. **Estratégia:** defino a estrutura, a mensagem e o objetivo de cada página.
-3. **Design:** crio o visual com a cara da sua marca, no computador e no celular.
-4. **Desenvolvimento:** transformo o design em um site rápido e responsivo.
-5. **Lançamento:** publico no seu domínio e acompanho o projeto no ar.
-
-## Tecnologias
-
-Next.js, React, TypeScript, Tailwind CSS, GSAP, Three.js, Node.js, PostgreSQL, Supabase e Vercel.
-
-O código dos projetos de clientes fica em repositórios privados.
-
-## Contato
-
-[WhatsApp](https://wa.me/5517996618272) · [Instagram](https://www.instagram.com/alva.dev95) · [TikTok](https://www.tiktok.com/@alva.dev95) · [alvadev.com.br](https://www.alvadev.com.br)
+[Site](https://www.alvadev.com.br) · [Instagram](https://www.instagram.com/alva.dev95) · [TikTok](https://www.tiktok.com/@alva.dev95) · [WhatsApp](https://wa.me/5517996618272)
