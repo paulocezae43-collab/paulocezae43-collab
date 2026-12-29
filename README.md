@@ -37,7 +37,7 @@ Sou desenvolvedor web em Catanduva, SP, e dono da **[Alva.dev](https://www.alvad
   </tr>
 </table>
 
-Quer ver outros estilos? A [página de demonstrações](https://www.alvadev.com.br/demonstracoes) reúne sites que criei para marcas fictícias.
+Quer ver outros estilos? A [página de demonstrações](https://www.alvadev.com.br/demonstracoes) reúne sites de exemplo, feitos com marcas fictícias.
 
 ## O que eu faço
 
